@@ -47,7 +47,6 @@ This project is configured for easy deployment on Vercel:
 ## 📧 Contact
 
 - Email: toraseomkar@gmail.com
-- Phone: +91 9373749899
 - LinkedIn: [omkar-torase07](https://linkedin.com/in/omkar-torase07)
 
 ## 📝 License
